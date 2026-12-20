@@ -1,4 +1,4 @@
-# Face Invaders
+# Face Invaders 👾
 
 ENGR-126 · Vibe Coding with AI · Project 9 — Playing a Game with Funny Faces
 
